@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="services.css" />
+    <script src="services.js"></script>
+    <title>Services — Bugatti Digital Agency</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container">
+        <a href="home.html" class="logo"> BUGATTI<span>.</span> </a>
+
+        <nav class="nav">
+          <a href="home.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="calculator.html">Calculator</a>
+        </nav>
+
+        <a href="home.html#contact" class="header-button"> Contact Us </a>
+      </div>
+    </header>
+
+    <main class="about-main">
+      <!-- 1. HERO СЕКЦИЯ -->
+      <section class="about-hero">
+        <div class="about-hero-glow"></div>
+        <span class="about-badge">⚡ PREMIUM DIGITAL SERVICES</span>
+        <h1 class="about-hero-title">
+          We Build Digital <br />
+          <span class="about-gradient-text">Masterpieces</span>
+        </h1>
+        <p class="about-hero-desc">
+          From ultra-fast websites to bold brand identities — Bugatti turns ambitious ideas into dominant digital products.
+        </p>
+        <div class="about-hero-actions">
+          <a href="#about-services" class="about-btn-primary">Explore Services ↓</a>
+          <a href="calculator.html" class="about-btn-secondary">Calculate Price</a>
+        </div>
+      </section>
+
+      <!-- 2. ФИЛЬТРЫ И КАРТОЧКИ УСЛУГ -->
+      <section class="about-services-section" id="about-services">
+        <div class="about-section-header">
+          <span class="about-section-tag">WHAT WE DO</span>
+          <h2 class="about-section-title">Solutions Built for <span>Speed & Scale</span></h2>
+
+          <!-- Кнопки фильтрации (работают через JS) -->
+          <div class="about-filters">
+            <button class="about-filter-btn active" data-filter="all">All Services</button>
+            <button class="about-filter-btn" data-filter="dev">Development</button>
+            <button class="about-filter-btn" data-filter="design">Design & Brand</button>
+            <button class="about-filter-btn" data-filter="growth">Growth & AI</button>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <!-- Карточка 1 -->
+          <article class="about-card" data-category="dev">
+            <div class="about-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80"
+                alt="Web Development"
+                class="about-card-img"
+              />
+              <span class="about-card-tag">01 / DEV</span>
+            </div>
+            <div class="about-card-body">
+              <h3 class="about-card-title">Web Development</h3>
+              <p class="about-card-text">
+                Blazing-fast custom websites, landing pages, and complex web applications built with clean, scalable code.
+              </p>
+              <ul class="about-card-list">
+                <li>Frontend & Backend Architecture</li>
+                <li>High-Speed Performance</li>
+                <li>Responsive Mobile-First</li>
+              </ul>
+              <a href="calculator.html" class="about-card-link">Estimate Project →</a>
+            </div>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="about-card" data-category="design">
+            <div class="about-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80"
+                alt="UI/UX Design"
+                class="about-card-img"
+              />
+              <span class="about-card-tag">02 / DESIGN</span>
+            </div>
+            <div class="about-card-body">
+              <h3 class="about-card-title">UI / UX Design</h3>
+              <p class="about-card-text">
+                Intuitive interfaces and dark-mode aesthetics engineered to captivate users and maximize conversion rates.
+              </p>
+              <ul class="about-card-list">
+                <li>Interactive Figma Prototypes</li>
+                <li>Design Systems & Wireframes</li>
+                <li>User Journey Optimization</li>
+              </ul>
+              <a href="calculator.html" class="about-card-link">Estimate Project →</a>
+            </div>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="about-card" data-category="design">
+            <div class="about-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=800&q=80"
+                alt="Brand Identity"
+                class="about-card-img"
+              />
+              <span class="about-card-tag">03 / BRAND</span>
+            </div>
+            <div class="about-card-body">
+              <h3 class="about-card-title">Brand Identity</h3>
+              <p class="about-card-text">
+                Unforgettable visual systems, logos, and typography that position your company ahead of the competition.
+              </p>
+              <ul class="about-card-list">
+                <li>Logo & Visual Guidelines</li>
+                <li>3D & Motion Graphics</li>
+                <li>Social Media Kits</li>
+              </ul>
+              <a href="calculator.html" class="about-card-link">Estimate Project →</a>
+            </div>
+          </article>
+
+          <!-- Карточка 4 -->
+          <article class="about-card" data-category="dev">
+            <div class="about-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80"
+                alt="Mobile Apps"
+                class="about-card-img"
+              />
+              <span class="about-card-tag">04 / MOBILE</span>
+            </div>
+            <div class="about-card-body">
+              <h3 class="about-card-title">Mobile Applications</h3>
+              <p class="about-card-text">
+                Native and cross-platform iOS & Android apps with smooth animations and rock-solid backend integration.
+              </p>
+              <ul class="about-card-list">
+                <li>iOS & Android Development</li>
+                <li>Push Notifications & APIs</li>
+                <li>App Store Launch Support</li>
+              </ul>
+              <a href="calculator.html" class="about-card-link">Estimate Project →</a>
+            </div>
+          </article>
+
+          <!-- Карточка 5 -->
+          <article class="about-card" data-category="growth">
+            <div class="about-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+                alt="SEO and Marketing"
+                class="about-card-img"
+              />
+              <span class="about-card-tag">05 / GROWTH</span>
+            </div>
+            <div class="about-card-body">
+              <h3 class="about-card-title">SEO & Performance</h3>
+              <p class="about-card-text">
+                Data-driven search engine optimization and targeted digital campaigns that bring real, paying clients.
+              </p>
+              <ul class="about-card-list">
+                <li>Technical SEO Audits</li>
+                <li>Conversion Rate Optimization</li>
+                <li>Analytics & Traffic Scaling</li>
+              </ul>
+              <a href="calculator.html" class="about-card-link">Estimate Project →</a>
+            </div>
+          </article>
+
+          <!-- Карточка 6 -->
+          <article class="about-card" data-category="growth">
+            <div class="about-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80"
+                alt="AI Automation"
+                class="about-card-img"
+              />
+              <span class="about-card-tag">06 / AI TECH</span>
+            </div>
+            <div class="about-card-body">
+              <h3 class="about-card-title">AI Integration</h3>
+              <p class="about-card-text">
+                Custom AI chatbots, workflow automation, and smart assistants tailored to cut costs and boost speed.
+              </p>
+              <ul class="about-card-list">
+                <li>24/7 Smart Support Bots</li>
+                <li>Business Process Automation</li>
+                <li>Custom LLM Workflows</li>
+              </ul>
+              <a href="calculator.html" class="about-card-link">Estimate Project →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. КАК МЫ РАБОТАЕМ (ЭТАПЫ) -->
+      <section class="about-process">
+        <div class="about-section-header">
+          <span class="about-section-tag">WORKFLOW</span>
+          <h2 class="about-section-title">How We <span>Deliver</span></h2>
+        </div>
+
+        <div class="about-steps">
+          <div class="about-step">
+            <div class="about-step-num">01</div>
+            <h4>Discovery</h4>
+            <p>We analyze your business, competitors, and goals to build a clear roadmap.</p>
+          </div>
+          <div class="about-step">
+            <div class="about-step-num">02</div>
+            <h4>Design</h4>
+            <p>We craft interactive prototypes with our signature bold aesthetics.</p>
+          </div>
+          <div class="about-step">
+            <div class="about-step-num">03</div>
+            <h4>Development</h4>
+            <p>Clean, fast, and responsive code tested across every screen size.</p>
+          </div>
+          <div class="about-step">
+            <div class="about-step-num">04</div>
+            <h4>Launch</h4>
+            <p>Deployment, speed optimization, and ongoing technical support.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. ФИНАЛЬНЫЙ БАННЕР (CTA) -->
+      <section class="about-cta">
+        <div class="about-cta-box">
+          <h2>Ready to accelerate your brand?</h2>
+          <p>Use our interactive calculator to get an instant project estimate in seconds.</p>
+          <a href="calculator.html" class="about-btn-primary">Open Price Calculator →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a href="home.html" class="logo"> BUGATTI<span>.</span> </a>
+
+          <p>Design. Technology. Innovation.</p>
+        </div>
+
+        <nav class="footer-nav">
+          <a href="home.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="calculator.html">Calculator</a>
+        </nav>
+
+        <p class="copyright">&copy; 2026 Bugatti. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT ДЛЯ ФИЛЬТРАЦИИ КАРТОЧЕК И ПЛАВНОГО СКРОЛЛА -->
+    <script>
+      const filterButtons = document.querySelectorAll('.about-filter-btn');
+      const serviceCards = document.querySelectorAll('.about-card');
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          // Убираем активный класс со всех кнопок и ставим на нажатую
+          filterButtons.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const filterValue = btn.getAttribute('data-filter');
+
+          serviceCards.forEach((card) => {
+            if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+    <script src="services.js"></script>
+  </body>
+</html>
