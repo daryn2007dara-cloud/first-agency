@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="portfolio.css">
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container">
+        <a href="home.html" class="logo"> BUGATTI<span>.</span> </a>
+
+        <nav class="nav">
+          <a href="home.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="calculator.html">Calculator</a>
+        </nav>
+
+        <a href="home.html#contact" class="header-button"> Contact Us </a>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <section class="portfolio-hero">
+        <div class="portfolio-hero-content">
+          <p class="portfolio-label">SELECTED WORK / 2026</p>
+
+          <h1>
+            Work that makes an
+            <span>impact.</span>
+          </h1>
+
+          <p class="portfolio-description">
+            Explore our projects across branding, web design and advertising.
+          </p>
+        </div>
+      </section>
+
+      <section class="portfolio-filters">
+        <div class="filter-container">
+          <button class="filter-btn active" data-filter="all">
+            All Projects
+          </button>
+
+          <button class="filter-btn" data-filter="branding">Branding</button>
+
+          <button class="filter-btn" data-filter="web">Web Design</button>
+
+          <button class="filter-btn" data-filter="advertising">
+            Advertising
+          </button>
+        </div>
+      </section>
+
+      <section class="portfolio-projects">
+        <div class="portfolio-grid">
+          <article class="project-card" data-category="advertising">
+            <img src="images/project-1.png" alt="Urban advertising campaign" />
+            <div class="project-info">
+              <span>Advertising</span>
+              <h2>Urban Campaign</h2>
+              <p>2026</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="branding">
+            <img src="images/project-2.png" alt="Brand identity design" />
+            <div class="project-info">
+              <span>Branding</span>
+              <h2>Identity System</h2>
+              <p>2026</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <img src="images/project-3.png" alt="Website design" />
+            <div class="project-info">
+              <span>Web Design</span>
+              <h2>Digital Experience</h2>
+              <p>2026</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="advertising">
+            <img src="images/project-4.png" alt="Creative poster design" />
+            <div class="project-info">
+              <span>Advertising</span>
+              <h2>Beyond Ordinary</h2>
+              <p>2026</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="branding">
+            <img src="images/project-5.png" alt="Product packaging design" />
+            <div class="project-info">
+              <span>Branding</span>
+              <h2>New Perspective</h2>
+              <p>2026</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <img src="images/project-6.png" alt="Digital platform interface" />
+            <div class="project-info">
+              <span>Web Design</span>
+              <h2>Future Interface</h2>
+              <p>2026</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <dialog class="project-modal" id="projectModal">
+        <div class="modal-content">
+          <button class="modal-close" aria-label="Close project">
+            &times;
+          </button>
+
+          <img id="modalImage" src="" alt="" />
+
+          <div class="modal-info">
+            <span id="modalCategory"></span>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+          </div>
+        </div>
+      </dialog>
+
+      <section class="portfolio-cta">
+        <div class="cta-content">
+          <p class="cta-label">YOUR PROJECT IS NEXT</p>
+
+          <h2>
+            Have a project
+            <span>in mind?</span>
+          </h2>
+
+          <p>Let's create something extraordinary together.</p>
+
+          <a href="calculator.html" class="cta-button">
+            Estimate Your Project
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a href="home.html" class="logo"> BUGATTI<span>.</span> </a>
+
+          <p>Design. Technology. Innovation.</p>
+        </div>
+
+        <nav class="footer-nav">
+          <a href="home.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="calculator.html">Calculator</a>
+        </nav>
+
+        <p class="copyright">&copy; 2026 Bugatti. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
