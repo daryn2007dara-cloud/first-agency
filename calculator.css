@@ -1,0 +1,363 @@
+:root {
+  --calc-black: #101010;
+  --calc-gray: #1a1a1a;
+  --calc-border: #292929;
+  --calc-orange: #ff6b00;
+  --calc-white: #f5f5f5;
+  --calc-muted: #b5b5b5;
+}
+
+.calc-page {
+  background: var(--calc-black);
+  color: var(--calc-white);
+}
+
+.calc-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+/* HERO */
+.calc-hero {
+  padding: 120px 0 80px;
+  border-bottom: 1px solid var(--calc-border);
+}
+
+.calc-tag {
+  color: var(--calc-orange);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.calc-hero-title {
+  font-size: clamp(36px, 6vw, 72px);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.calc-hero-title span {
+  color: var(--calc-orange);
+}
+
+.calc-hero-text {
+  max-width: 600px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--calc-muted);
+}
+/* SERVICES */
+.calc-services {
+  padding: 80px 0;
+  border-bottom: 1px solid var(--calc-border);
+}
+
+.calc-title {
+  font-size: clamp(26px, 3.5vw, 40px);
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.calc-title span {
+  color: var(--calc-orange);
+}
+
+.calc-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.calc-service {
+  background: var(--calc-gray);
+  border: 1px solid var(--calc-border);
+  border-radius: 12px;
+  padding: 30px 24px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.3s, transform 0.3s;
+}
+
+.calc-service:hover {
+  transform: translateY(-4px);
+}
+
+/* Скрываем стандартную галочку */
+.calc-service-input {
+  display: none;
+}
+
+/* Когда услуга выбрана, рамка становится оранжевой */
+.calc-service:has(.calc-service-input:checked) {
+  border-color: var(--calc-orange);
+  background: #241608;
+}
+
+.calc-service-name {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.calc-service-desc {
+  color: var(--calc-muted);
+  font-size: 15px;
+}
+
+.calc-service-price {
+  margin-top: 10px;
+  color: var(--calc-orange);
+  font-weight: 700;
+}
+/* BUDGET + TIMELINE */
+.calc-options {
+  padding: 80px 0;
+  border-bottom: 1px solid var(--calc-border);
+}
+
+.calc-options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.calc-budget-value {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--calc-orange);
+  margin-bottom: 20px;
+}
+
+.calc-range {
+  width: 100%;
+  accent-color: var(--calc-orange);
+  cursor: pointer;
+}
+
+.calc-range-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  color: var(--calc-muted);
+  font-size: 14px;
+}
+
+.calc-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.calc-timeline .calc-title {
+  margin-bottom: 10px;
+}
+
+.calc-time {
+  background: var(--calc-gray);
+  border: 1px solid var(--calc-border);
+  border-radius: 12px;
+  padding: 18px 24px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: border-color 0.3s;
+}
+
+.calc-time:hover {
+  border-color: var(--calc-orange);
+}
+
+.calc-time-input {
+  display: none;
+}
+
+.calc-time:has(.calc-time-input:checked) {
+  border-color: var(--calc-orange);
+  background: #241608;
+}
+
+.calc-time-name {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.calc-time-desc {
+  color: var(--calc-muted);
+  font-size: 14px;
+}
+/* RESULT */
+.calc-result {
+  padding: 80px 0 100px;
+}
+
+.calc-result-box {
+  background: var(--calc-gray);
+  border: 1px solid var(--calc-orange);
+  border-radius: 16px;
+  padding: 60px 30px;
+  text-align: center;
+}
+
+.calc-result-label {
+  color: var(--calc-muted);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.calc-result-total {
+  font-size: clamp(48px, 8vw, 88px);
+  font-weight: 800;
+  color: var(--calc-orange);
+  margin-bottom: 20px;
+}
+
+.calc-result-note {
+  max-width: 500px;
+  margin: 0 auto 40px;
+  color: var(--calc-muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.calc-btn {
+  display: inline-block;
+  background: var(--calc-orange);
+  color: var(--calc-black);
+  font-weight: 700;
+  padding: 16px 40px;
+  border-radius: 8px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.calc-btn:hover {
+  transform: translateY(-3px);
+  background: #ff8533;
+}
+/* АДАПТИВ: планшеты и телефоны */
+@media (max-width: 768px) {
+
+  .calc-container {
+    padding: 0 20px;
+  }
+
+  .calc-hero {
+    padding: 80px 0 50px;
+  }
+
+  .calc-services,
+  .calc-options {
+    padding: 50px 0;
+  }
+
+  .calc-result {
+    padding: 50px 0 70px;
+  }
+
+  .calc-options-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .calc-budget-value {
+    font-size: 40px;
+  }
+
+  .calc-hero-text {
+    font-size: 16px;
+  }
+
+  .calc-result-box {
+    padding: 40px 20px;
+  }
+}
+/* BREAKDOWN */
+.calc-breakdown {
+  list-style: none;
+  max-width: 400px;
+  margin: 0 auto 30px;
+  padding: 0;
+}
+
+.calc-breakdown li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--calc-border);
+  color: var(--calc-muted);
+  font-size: 15px;
+}
+
+.calc-breakdown li span:last-child {
+  color: var(--calc-white);
+  font-weight: 600;
+}
+/* BUNDLE DISCOUNT */
+.calc-bundle-hint {
+  margin: -20px 0 30px;
+  color: var(--calc-muted);
+}
+
+.calc-bundle-hint span {
+  color: var(--calc-orange);
+  font-weight: 700;
+}
+
+.calc-breakdown li.calc-discount-row,
+.calc-breakdown li.calc-discount-row span:last-child {
+  color: var(--calc-orange);
+  font-weight: 700;
+}
+/* ICONS */
+.calc-service {
+  position: relative; /* нужно, чтобы галочка встала в угол карточки */
+}
+
+.calc-service-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: var(--calc-black);
+  border: 1px solid var(--calc-border);
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  transition: border-color 0.3s;
+}
+
+.calc-service:has(.calc-service-input:checked) .calc-service-icon {
+  border-color: var(--calc-orange);
+}
+
+/* Галочка в углу выбранной карточки */
+.calc-service::after {
+  content: "✓";
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--calc-orange);
+  color: var(--calc-black);
+  font-size: 14px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.calc-service:has(.calc-service-input:checked)::after {
+  opacity: 1;
+  transform: scale(1);
+}

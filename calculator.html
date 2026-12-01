@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+<script src="calculator.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container">
+        <a href="home.html" class="logo"> BUGATTI<span>.</span> </a>
+
+        <nav class="nav">
+          <a href="home.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="calculator.html">Calculator</a>
+        </nav>
+
+        <a href="index.html#contact" class="header-button"> Contact Us </a>
+      </div>
+    </header>
+
+<!-- MAIN -->
+ <main class="calc-page">
+  <section class="calc-hero">
+    <div class="calc-container">
+      <p class="calc-tag">Calculator</p>
+      <h1 class="calc-hero-title">
+        Estimate your <span>project cost</span>
+      </h1>
+      <p class="calc-hero-text">
+        Choose the services, set your budget and timeline,
+        and get an approximate price in seconds.
+      </p>
+    </div>
+  </section>
+    <section class="calc-services">
+    <div class="calc-container">
+      <h2 class="calc-title">1. Choose <span>services</span></h2>
+<p class="calc-bundle-hint">Choose 3 or more services and get <span>10% off</span></p>
+
+      <div class="calc-services-grid">
+
+        <label class="calc-service">
+          <input type="checkbox" class="calc-service-input" data-price="800">
+          <span class="calc-service-icon">📱</span>
+          <span class="calc-service-name">SMM</span>
+          <span class="calc-service-desc">Social media management</span>
+          <span class="calc-service-price">from $800</span>
+        </label>
+
+        <label class="calc-service">
+          <input type="checkbox" class="calc-service-input" data-price="1200">
+          <span class="calc-service-icon">🎯</span>
+          <span class="calc-service-name">Google Ads</span>
+          <span class="calc-service-desc">Targeted advertising</span>
+          <span class="calc-service-price">from $1200</span>
+        </label>
+
+        <label class="calc-service">
+          <input type="checkbox" class="calc-service-input" data-price="1000">
+          <span class="calc-service-icon">🔍</span>
+          <span class="calc-service-name">SEO</span>
+          <span class="calc-service-desc">Search engine optimization</span>
+          <span class="calc-service-price">from $1000</span>
+        </label>
+
+        <label class="calc-service">
+          <input type="checkbox" class="calc-service-input" data-price="1500">
+          <span class="calc-service-icon">🎨</span>
+          <span class="calc-service-name">Design</span>
+          <span class="calc-service-desc">Branding and web design</span>
+          <span class="calc-service-price">from $1500</span>
+        </label>
+
+        <label class="calc-service">
+          <input type="checkbox" class="calc-service-input" data-price="2000">
+          <span class="calc-service-icon">🎬</span>
+          <span class="calc-service-name">Video</span>
+          <span class="calc-service-desc">Promo videos and ads</span>
+          <span class="calc-service-price">from $2000</span>
+        </label>
+
+      </div>
+    </div>
+  </section>
+    <section class="calc-options">
+    <div class="calc-container calc-options-grid">
+
+      <div class="calc-budget">
+        <h2 class="calc-title">2. Ad <span>budget</span></h2>
+        <p class="calc-budget-value">$<span id="calc-budget-output">1000</span></p>
+        <input
+          type="range"
+          id="calc-budget"
+          class="calc-range"
+          min="0"
+          max="10000"
+          step="100"
+          value="1000"
+        >
+        <div class="calc-range-labels">
+          <span>$0</span>
+          <span>$10 000</span>
+        </div>
+      </div>
+
+      <div class="calc-timeline">
+        <h2 class="calc-title">3. <span>Timeline</span></h2>
+
+        <label class="calc-time">
+          <input type="radio" name="calc-time" class="calc-time-input" data-multiplier="1.5">
+          <span class="calc-time-name">Urgent</span>
+          <span class="calc-time-desc">2 weeks, +50%</span>
+        </label>
+
+        <label class="calc-time">
+          <input type="radio" name="calc-time" class="calc-time-input" data-multiplier="1" checked>
+          <span class="calc-time-name">Standard</span>
+          <span class="calc-time-desc">1 month, regular price</span>
+        </label>
+
+        <label class="calc-time">
+          <input type="radio" name="calc-time" class="calc-time-input" data-multiplier="0.9">
+          <span class="calc-time-name">Long-term</span>
+          <span class="calc-time-desc">3 months, -10%</span>
+        </label>
+      </div>
+
+    </div>
+  </section>
+    <section class="calc-result">
+    <div class="calc-container">
+      <div class="calc-result-box">
+        <p class="calc-result-label">Estimated cost</p>
+        <p class="calc-result-total">$<span id="calc-total">0</span></p>
+        <ul class="calc-breakdown" id="calc-breakdown"></ul>
+        <p class="calc-result-note">
+          This is an approximate price. The final cost depends on your project details.
+        </p>
+        <a href="index.html#contact" class="calc-btn">Get exact quote</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+
+
+
+
+
+
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a href="home.html" class="logo"> BUGATTI<span>.</span> </a>
+
+          <p>Design. Technology. Innovation.</p>
+        </div>
+
+        <nav class="footer-nav">
+          <a href="home.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="calculator.html">Calculator</a>
+        </nav>
+
+        <p class="copyright">&copy; 2026 Bugatti. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
