@@ -1,3 +1,5 @@
+console.log("Portfolio JS is working");
+
 const filterButtons = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
 
