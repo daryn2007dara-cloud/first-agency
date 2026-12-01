@@ -121,3 +121,19 @@ a {
         text-align: center;
     }
 }
+
+.nav,
+.footer-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+@media (max-width: 1000px) {
+    .header-container,
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
