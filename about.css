@@ -1,0 +1,241 @@
+:root {
+  --about-black: #101010;
+  --about-gray: #1a1a1a;
+  --about-border: #292929;
+  --about-orange: #ff6b00;
+  --about-white: #f5f5f5;
+  --about-muted: #b5b5b5;
+}
+.about-page {
+  background: var(--about-black);
+  color: var(--about-white);
+}
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+/* HERO */
+.about-hero {
+  padding: 120px 0 100px;
+  border-bottom: 1px solid var(--about-border);
+}
+
+.about-tag {
+  color: var(--about-orange);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.about-hero-title {
+  font-size: clamp(36px, 6vw, 72px);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.about-hero-title span {
+  color: var(--about-orange);
+}
+
+.about-hero-text {
+  max-width: 600px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--about-muted);
+}
+.about-story {
+  padding: 100px 0;
+  border-bottom: 1px solid var(--about-border);
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.about-title {
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.about-title span {
+  color: var(--about-orange);
+}
+
+.about-story-text p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--about-muted);
+  margin-bottom: 20px;
+}
+/* STATS */
+.about-stats {
+  padding: 100px 0;
+  border-bottom: 1px solid var(--about-border);
+}
+
+.about-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.about-stat {
+  background: var(--about-gray);
+  border: 1px solid var(--about-border);
+  border-radius: 12px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: border-color 0.3s;
+}
+
+.about-stat:hover {
+  border-color: var(--about-orange);
+}
+
+.about-stat-number {
+  display: block;
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 800;
+  color: var(--about-orange);
+  margin-bottom: 10px;
+}
+
+.about-stat-label {
+  color: var(--about-muted);
+  font-size: 16px;
+}
+/* TEAM */
+.about-team {
+  padding: 100px 0;
+  border-bottom: 1px solid var(--about-border);
+}
+
+.about-team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.about-member {
+  background: var(--about-gray);
+  border: 1px solid var(--about-border);
+  border-radius: 12px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.about-member:hover {
+  transform: translateY(-6px);
+  border-color: var(--about-orange);
+}
+
+.about-member-photo {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: var(--about-orange);
+  color: var(--about-black);
+  font-size: 32px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-member-name {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.about-member-role {
+  color: var(--about-muted);
+  font-size: 15px;
+}
+/* CTA */
+.about-cta {
+  padding: 100px 0;
+}
+
+.about-cta-box {
+  text-align: center;
+}
+
+.about-cta-text {
+  max-width: 500px;
+  margin: 20px auto 40px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--about-muted);
+}
+
+.about-btn {
+  display: inline-block;
+  background: var(--about-orange);
+  color: var(--about-black);
+  font-weight: 700;
+  padding: 16px 40px;
+  border-radius: 8px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.about-btn:hover {
+  transform: translateY(-3px);
+  background: #ff8533;
+}
+/* ПОЯВЛЕНИЕ ПРИ ПРОКРУТКЕ */
+.about-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.about-reveal.about-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* АДАПТИВ: планшеты и телефоны */
+@media (max-width: 768px) {
+
+  .about-container {
+    padding: 0 20px;
+  }
+
+  .about-hero {
+    padding: 80px 0 60px;
+  }
+
+  .about-story,
+  .about-stats,
+  .about-team,
+  .about-cta {
+    padding: 60px 0;
+  }
+
+  .about-story-grid,
+  .about-stats-grid,
+  .about-team-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-team-grid {
+    margin-top: 30px;
+  }
+
+  .about-hero-text,
+  .about-story-text p,
+  .about-cta-text {
+    font-size: 16px;
+  }
+}
