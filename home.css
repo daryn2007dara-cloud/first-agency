@@ -1,0 +1,396 @@
+.home-hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+}
+
+.home-hero-content {
+    max-width: 800px;
+}
+
+.home-hero-label {
+    color: #ff6b00;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.home-hero h1 {
+    font-size: clamp(42px, 7vw, 90px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.home-hero h1 span {
+    color: #ff6b00;
+}
+
+.home-hero-description {
+    font-size: 20px;
+    color: #aaaaaa;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.home-hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.home-hero-buttons a {
+    padding: 15px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.home-hero-buttons a:first-child {
+    background: #ff6b00;
+    color: white;
+}
+
+.home-hero-buttons a:last-child {
+    border: 1px solid #ff6b00;
+    color: #ff6b00;
+}
+
+.home-hero-buttons a:first-child:hover {
+    background: #d95700;
+}
+
+.home-hero-buttons a:last-child:hover {
+    background: #ff6b00;
+    color: white;
+}
+
+.home-hero {
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.home-hero-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.home-hero-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.home-hero-image img {
+    width: 100%;
+    border-radius: 20px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .home-hero {
+        flex-direction: column;
+    }
+
+    .home-hero-buttons {
+        flex-wrap: wrap;
+    }
+}
+
+.home-services {
+    padding: 100px 10%;
+}
+
+.home-section-label {
+    color: #ff6b00;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.home-services h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 40px;
+}
+
+.home-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.home-service-card {
+    background: #191919;
+    border: 1px solid #303030;
+    border-radius: 12px;
+    padding: 35px;
+    transition: 0.3s;
+}
+
+.home-service-card span {
+    color: #ff6b00;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.home-service-card h3 {
+    margin: 20px 0 15px;
+}
+
+.home-service-card p {
+    color: #aaaaaa;
+    line-height: 1.6;
+}
+
+.home-service-card:hover {
+    border-color: #ff6b00;
+    transform: translateY(-8px);
+}
+
+@media (max-width: 768px) {
+    .home-services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.home-hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+}
+
+.home-hero {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.home-hero-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.home-hero-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.home-hero h1 {
+    font-size: clamp(36px, 4vw, 64px);
+}
+
+.home-hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+    .home-hero {
+        flex-direction: column;
+    }
+}
+
+.home-hero-image img {
+    transform: scale(1.4);
+}
+
+.home-hero {
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+    .home-hero-image img {
+        transform: scale(1);
+    }
+}
+
+.home-projects {
+    padding: 100px 10%;
+}
+
+.home-projects h2 {
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.home-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.home-project-card {
+    background: #191919;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.home-project-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.home-project-card h3 {
+    margin: 20px 20px 10px;
+    font-size: 24px;
+}
+
+.home-project-card p {
+    color: #ff6b00;
+    margin: 0 20px;
+}
+
+.home-project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #ff6b0020;
+}
+
+@media (max-width: 768px) {
+    .home-projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-projects h2 {
+        font-size: 32px;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.home-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 80px 10%;
+    background: #151515;
+    text-align: center;
+}
+
+.home-stat h2 {
+    color: #ff6b00;
+    font-size: 56px;
+    margin-bottom: 10px;
+}
+
+.home-stat p {
+    color: #aaaaaa;
+}
+
+@media (max-width: 768px) {
+    .home-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.home-contact {
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.home-contact-content {
+    flex: 1;
+}
+
+.home-contact-content h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    margin-bottom: 25px;
+}
+
+.home-contact-content h2 span {
+    color: #ff6b00;
+}
+
+.home-contact-content p {
+    color: #aaaaaa;
+    line-height: 1.6;
+}
+
+.home-contact-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.home-contact-form input,
+.home-contact-form textarea {
+    background: #191919;
+    border: 1px solid #303030;
+    border-radius: 8px;
+    padding: 18px;
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.home-contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.home-contact-form input:focus,
+.home-contact-form textarea:focus {
+    outline: 1px solid #ff6b00;
+}
+
+.home-contact-form button {
+    background: #ff6b00;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 18px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.home-contact-form button:hover {
+    background: #d95700;
+}
+
+@media (max-width: 768px) {
+    .home-contact {
+        flex-direction: column;
+    }
+
+    .home-contact-form {
+        width: 100%;
+    }
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hidden,
+    .visible {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
