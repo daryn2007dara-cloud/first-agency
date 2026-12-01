@@ -1,0 +1,303 @@
+.portfolio-hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 20px 60px;
+    background: #101010;
+    text-align: center;
+}
+
+.portfolio-hero-content {
+    max-width: 900px;
+}
+
+.portfolio-label {
+    color: #ff6b00;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 24px;
+}
+
+.portfolio-hero h1 {
+    font-size: clamp(42px, 7vw, 90px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -3px;
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.portfolio-hero h1 span {
+    color: #ff6b00;
+}
+
+.portfolio-description {
+    max-width: 550px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #999999;
+}
+
+.portfolio-filters {
+    padding: 20px 20px 50px;
+    background: #101010;
+}
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.filter-btn {
+    padding: 12px 26px;
+    background: transparent;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    color: #999999;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    border-color: #ff6b00;
+    color: #ff6b00;
+}
+
+.filter-btn.active {
+    background: #ff6b00;
+    border-color: #ff6b00;
+    color: #101010;
+}
+
+.portfolio-projects {
+    padding: 20px 40px 100px;
+    background: #101010;
+}
+
+.portfolio-grid {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.project-card {
+    background: #181818;
+    border: 1px solid #252525;
+    overflow: hidden;
+    cursor: pointer;
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff6b00;
+}
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    display: block;
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info span {
+    color: #ff6b00;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.project-info h2 {
+    color: #ffffff;
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.project-info p {
+    color: #888888;
+    font-size: 14px;
+}
+
+.project-modal {
+    width: 90%;
+    max-width: 850px;
+    max-height: 90vh;
+    margin: auto;
+    padding: 0;
+    background: #181818;
+    color: #ffffff;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    overflow-y: auto;
+}
+
+.project-modal::backdrop {
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+}
+
+.modal-content {
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #101010;
+    color: #ffffff;
+    font-size: 28px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.modal-close:hover {
+    background: #ff6b00;
+}
+
+#modalImage {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.modal-info {
+    padding: 35px;
+}
+
+#modalCategory {
+    color: #ff6b00;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#modalTitle {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+#modalDescription {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.portfolio-cta {
+    padding: 100px 20px;
+    background: #181818;
+    border-top: 1px solid #333333;
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cta-label {
+    color: #ff6b00;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.portfolio-cta h2 {
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.portfolio-cta h2 span {
+    color: #ff6b00;
+}
+
+.portfolio-cta p:not(.cta-label) {
+    color: #999999;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 16px 32px;
+    background: #ff6b00;
+    color: #101010;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background 0.3s ease,
+                transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #ff8533;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+
+    .portfolio-hero {
+        min-height: 320px;
+        padding: 60px 20px;
+    }
+
+    .portfolio-hero h1 {
+        font-size: 42px;
+        letter-spacing: -1px;
+    }
+
+    .portfolio-projects {
+        padding: 20px 20px 60px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .project-info {
+        padding: 20px;
+    }
+
+    .project-info h2 {
+        font-size: 24px;
+    }
+
+    .filter-btn {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .modal-info {
+        padding: 20px;
+    }
+
+    #modalTitle {
+        font-size: 28px;
+    }
+
+    .portfolio-cta {
+        padding: 60px 20px;
+    }
+}
